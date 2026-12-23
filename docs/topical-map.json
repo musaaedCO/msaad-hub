@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-12-23T15:39:41.559Z",
+  "brandName": "مساعد",
+  "hubTitle": "مساعد — Complete Service Guide & Directory",
+  "pagesUrl": "https://musaaedco.github.io/msaad-hub/",
+  "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki",
+  "repoUrl": "https://github.com/musaaedCO/msaad-hub",
+  "officialSiteUrl": "https://musaaed.com/",
+  "socialLinks": {},
+  "totals": {
+    "keywords": 12,
+    "publishedRepos": 12,
+    "categories": 2,
+    "targetUrls": 12
+  },
+  "categories": [
+    {
+      "id": "cluster_1_msaad",
+      "name": "مساعد",
+      "slug": "msaad",
+      "intent": "local",
+      "categoryPageUrl": "https://musaaedco.github.io/msaad-hub/msaad.html",
+      "primaryTargetUrl": "https://musaaed.com/",
+      "relatedTopics": [
+        "أسعار مساعد",
+        "أفضل مساعد مجربة",
+        "معايير اختيار مساعد",
+        "دليل مساعد خطوة بخطوة",
+        "الأسئلة الشائعة حول مساعد",
+        "مقارنة باقات مساعد"
+      ],
+      "guides": [
+        {
+          "keyword": "مساعد",
+          "status": "PUBLISHED",
+          "repoSlug": "msaad",
+          "repoUrl": "https://github.com/musaaedCO/msaad",
+          "pagesUrl": "https://musaaedco.github.io/msaad/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad",
+          "targetUrl": "https://musaaed.com/"
+        },
+        {
+          "keyword": "مساعد السعودية",
+          "status": "PUBLISHED",
+          "repoSlug": "msaad-saudi",
+          "repoUrl": "https://github.com/musaaedCO/msaad-saudi",
+          "pagesUrl": "https://musaaedco.github.io/msaad-saudi/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-saudi",
+          "targetUrl": "https://musaaed.com/sa/"
+        },
+        {
+          "keyword": "صفحة كشف التسربات في مساعد",
+          "status": "PUBLISHED",
+          "repoSlug": "sfhh-leak-detection-msaad",
+          "repoUrl": "https://github.com/musaaedCO/sfhh-leak-detection-msaad",
+          "pagesUrl": "https://musaaedco.github.io/sfhh-leak-detection-msaad/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-leak-detection-msaad",
+          "targetUrl": "https://musaaed.com/sa/water-leak-detection/"
+        },
+        {
+          "keyword": "خدمة صيانة المكيفات من مساعد",
+          "status": "PUBLISHED",
+          "repoSlug": "service-ac-repair-msaad",
+          "repoUrl": "https://github.com/musaaedCO/service-ac-repair-msaad",
+          "pagesUrl": "https://musaaedco.github.io/service-ac-repair-msaad/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/service-ac-repair-msaad",
+          "targetUrl": "https://musaaed.com/sa/ac-maintenance/"
+        },
+        {
+          "keyword": "خدمات السباكة لدى مساعد",
+          "status": "PUBLISHED",
+          "repoSlug": "services-plumbing-msaad",
+          "repoUrl": "https://github.com/musaaedCO/services-plumbing-msaad",
+          "pagesUrl": "https://musaaedco.github.io/services-plumbing-msaad/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-plumbing-msaad",
+          "targetUrl": "https://musaaed.com/sa/plumbing/"
+        },
+        {
+          "keyword": "خدمات مساعد في الرياض",
+          "status": "PUBLISHED",
+          "repoSlug": "services-msaad-riyadh",
+          "repoUrl": "https://github.com/musaaedCO/services-msaad-riyadh",
+          "pagesUrl": "https://musaaedco.github.io/services-msaad-riyadh/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-riyadh",
+          "targetUrl": "https://musaaed.com/sa/riyadh/"
+        },
+        {
+          "keyword": "مساعد الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "msaad-uae",
+          "repoUrl": "https://github.com/musaaedCO/msaad-uae",
+          "pagesUrl": "https://musaaedco.github.io/msaad-uae/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-uae",
+          "targetUrl": "https://musaaed.com/ae/"
+        },
+        {
+          "keyword": "دليل الخدمة على موقع مساعد",
+          "status": "PUBLISHED",
+          "repoSlug": "guide-service-website-msaad",
+          "repoUrl": "https://github.com/musaaedCO/guide-service-website-msaad",
+          "pagesUrl": "https://musaaedco.github.io/guide-service-website-msaad/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/guide-service-website-msaad",
+          "targetUrl": "https://musaaed.com/ae/pest-control/"
+        },
+        {
+          "keyword": "خدمات مساعد في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "services-msaad-dubai",
+          "repoUrl": "https://github.com/musaaedCO/services-msaad-dubai",
+          "pagesUrl": "https://musaaedco.github.io/services-msaad-dubai/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-dubai",
+          "targetUrl": "https://musaaed.com/ae/dubai/"
+        },
+        {
+          "keyword": "صفحة تصميم المطابخ",
+          "status": "PUBLISHED",
+          "repoSlug": "sfhh-design-mtabkh",
+          "repoUrl": "https://github.com/musaaedCO/sfhh-design-mtabkh",
+          "pagesUrl": "https://musaaedco.github.io/sfhh-design-mtabkh/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh",
+          "targetUrl": "https://musaaed.com/ae/kitchen-design-installation/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_2_musaaed-com-sa-insulatio",
+      "name": "musaaed.com/sa/insulation",
+      "slug": "musaaed-com-sa-insulation",
+      "intent": "commercial",
+      "categoryPageUrl": "https://musaaedco.github.io/msaad-hub/musaaed-com-sa-insulation.html",
+      "primaryTargetUrl": "https://musaaed.com/sa/insulation/",
+      "relatedTopics": [
+        "أسعار musaaed.com/sa/insulation",
+        "أفضل musaaed.com/sa/insulation مجربة",
+        "معايير اختيار musaaed.com/sa/insulation",
+        "دليل musaaed.com/sa/insulation خطوة بخطوة",
+        "الأسئلة الشائعة حول musaaed.com/sa/insulation",
+        "مقارنة باقات musaaed.com/sa/insulation"
+      ],
+      "guides": [
+        {
+          "keyword": "تفاصيل تنظيف مداخن المطاعم",
+          "status": "PUBLISHED",
+          "repoSlug": "tfasyl-cleaning-mdakhn-mtaam",
+          "repoUrl": "https://github.com/musaaedCO/tfasyl-cleaning-mdakhn-mtaam",
+          "pagesUrl": "https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/tfasyl-cleaning-mdakhn-mtaam",
+          "targetUrl": "https://musaaed.com/sa/chimney-cleaning/"
+        },
+        {
+          "keyword": "musaaed.com/sa/insulation",
+          "status": "PUBLISHED",
+          "repoSlug": "musaaed-com-sa-insulation",
+          "repoUrl": "https://github.com/musaaedCO/musaaed-com-sa-insulation",
+          "pagesUrl": "https://musaaedco.github.io/musaaed-com-sa-insulation/",
+          "wikiUrl": "https://github-wiki-see.page/m/musaaedCO/msaad/wiki/musaaed-com-sa-insulation",
+          "targetUrl": "https://musaaed.com/sa/insulation/"
+        }
+      ]
+    }
+  ]
+}
