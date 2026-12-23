@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مساعد — Complete Service Guide &amp; Directory</title>
+  <meta name="description" content="الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث." />
+  <link rel="canonical" href="https://musaaedco.github.io/msaad-hub/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مساعد — Complete Service Guide &amp; Directory" />
+  <meta property="og:description" content="الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث." />
+  <meta property="og:url" content="https://musaaedco.github.io/msaad-hub/" />
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --accent: #0F766E;
+      --accent-2: #1D4ED8;
+      --accent-soft: #F0FDFA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Cairo", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header.hero {
+      background: linear-gradient(135deg, #0F172A 0%, #0F4C5C 60%, #134E4A 100%);
+      color: #FFFFFF;
+      padding: 48px 0 42px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .top-nav {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; font-size: 13px; margin-bottom: 24px; color: #CBD5E1;
+    }
+    .top-nav a { color: #E2E8F0; font-weight: 500; }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(1.75rem, 3.3vw, 2.5rem); line-height: 1.25; }
+    .hero p.lead { margin: 0; max-width: 72ch; color: #CBD5E1; font-size: 1.02rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px;
+      border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none !important;
+    }
+    .btn-primary { background: #FFFFFF; color: #0F172A; }
+    .btn-wa { background: #16A34A; color: #FFFFFF; }
+    .btn-outline { background: rgba(255,255,255,0.12); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28); }
+    .kpi-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px; margin-top: 26px;
+    }
+    .kpi {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 10px; padding: 14px 16px;
+    }
+    .kpi .num { font-size: 1.45rem; font-weight: 700; color: #FFFFFF; }
+    .kpi .lbl { font-size: 12px; color: #CBD5E1; margin-top: 2px; }
+    main { padding: 36px 0 64px; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      margin-bottom: 24px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 14px 16px;
+    }
+    .search-input {
+      flex: 1; min-width: 240px; padding: 9px 14px; border: 1px solid var(--border);
+      border-radius: 8px; font-size: 14px; color: var(--ink); background: #F8FAFC;
+    }
+    .search-input:focus { outline: none; border-color: var(--accent-2); background: #FFFFFF; }
+    .cluster-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .cluster-chip {
+      padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 500;
+      cursor: pointer; text-decoration: none;
+    }
+    .cluster-chip:hover, .cluster-chip.active {
+      border-color: var(--accent); background: var(--accent-soft); color: var(--accent);
+    }
+    section.silo {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 24px; margin-bottom: 24px;
+    }
+    .silo-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #F1F5F9; margin-bottom: 16px;
+    }
+    .silo-head h2 { margin: 0; font-size: 1.25rem; color: var(--ink); }
+    .silo-meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .silo-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px;
+    }
+    article.spoke {
+      border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: #FCFDFE;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    article.spoke h3 { margin: 0; font-size: 15px; line-height: 1.45; color: var(--ink); }
+    article.spoke h3 a { color: var(--ink); text-decoration: none; }
+    article.spoke h3 a:hover { color: var(--accent-2); text-decoration: underline; }
+    .spoke-links { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+    .spoke-links a {
+      padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+      background: #FFFFFF; color: var(--ink); font-weight: 500;
+    }
+    .spoke-links a.pages { border-color: #99F6E4; color: #0F766E; background: #F0FDFA; }
+    .spoke-links a.target { border-color: #BFDBFE; color: #1D4ED8; background: #EFF6FF; }
+    .social-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .social-pill {
+      display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 7px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
+      color: #F8FAFC !important; font-size: 12px; font-weight: 500; text-decoration: none !important;
+    }
+    .social-pill:hover { background: rgba(255,255,255,0.2); }
+    .expansion-box {
+      margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border);
+      font-size: 13px; color: var(--muted);
+    }
+    .expansion-box strong { color: var(--ink); }
+    .breadcrumb {
+      font-size: 13px; color: #CBD5E1; margin-bottom: 14px; display: flex; gap: 6px; flex-wrap: wrap;
+    }
+    .breadcrumb a { color: #E2E8F0; }
+    footer {
+      border-top: 1px solid var(--border); background: var(--surface);
+      padding: 28px 0; font-size: 13px; color: var(--muted);
+    }
+    .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://musaaedco.github.io/msaad-hub/#website","url":"https://musaaedco.github.io/msaad-hub/","name":"مساعد — Complete Service Guide & Directory","description":"الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث.","inLanguage":"ar","sameAs":["https://github.com/musaaedCO/msaad-hub","https://musaaed.com/"]},{"@type":"Organization","@id":"https://musaaedco.github.io/msaad-hub/#org","name":"مساعد","url":"https://musaaed.com/","sameAs":["https://github.com/musaaedCO/msaad-hub","https://musaaedco.github.io/msaad-hub/","https://github-wiki-see.page/m/musaaedCO/msaad/wiki"]},{"@type":"CollectionPage","@id":"https://musaaedco.github.io/msaad-hub/#collection","url":"https://musaaedco.github.io/msaad-hub/","name":"مساعد — Complete Service Guide & Directory","description":"الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث.","isPartOf":{"@id":"https://musaaedco.github.io/msaad-hub/#website"},"about":{"@id":"https://musaaedco.github.io/msaad-hub/#org"},"dateModified":"2026-12-23","mainEntity":{"@type":"ItemList","numberOfItems":2,"itemListElement":[{"@type":"ListItem","position":1,"name":"مساعد","url":"https://musaaedco.github.io/msaad-hub/msaad.html","description":"دليل شامل يضم 10 خدمة وموضوعاً متخصصاً حول «مساعد» مع أبرز التفاصيل والإجابات المحدثة."},{"@type":"ListItem","position":2,"name":"musaaed.com/sa/insulation","url":"https://musaaedco.github.io/msaad-hub/musaaed-com-sa-insulation.html","description":"دليل شامل يضم 2 خدمة وموضوعاً متخصصاً حول «musaaed.com/sa/insulation» مع أبرز التفاصيل والإجابات المحدثة."}]}}]}</script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="top-nav" aria-label="Primary">
+        <strong>مساعد</strong>
+        <div>
+          <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki" target="_blank" rel="noopener noreferrer">الموسوعة</a> ·
+          <a href="https://musaaed.com/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a> · 
+          <a href="https://github.com/musaaedCO/msaad-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </nav>
+      <h1>مساعد — Complete Service Guide &amp; Directory</h1>
+      <p class="lead">الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="https://musaaed.com/" target="_blank" rel="noopener noreferrer">الموقع الرسمي — مساعد</a><a class="btn btn-outline" href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki" target="_blank" rel="noopener noreferrer">الموسوعة والأسئلة الشائعة</a></div>
+      
+      <div class="kpi-strip">
+        <div class="kpi">
+          <div class="num">2</div>
+          <div class="lbl">أقسام الخدمات</div>
+        </div>
+        <div class="kpi">
+          <div class="num">12 / 12</div>
+          <div class="lbl">أدلة جاهزة للتصفح</div>
+        </div>
+        <div class="kpi">
+          <div class="num">12</div>
+          <div class="lbl">صفحات رسمية</div>
+        </div>
+        <div class="kpi">
+          <div class="num">2026-12-23</div>
+          <div class="lbl">آخر تحديث</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <input id="hubSearch" class="search-input" type="search" placeholder="ابحث في جميع الخدمات والأدلة..." aria-label="Search guides" />
+      <span class="silo-meta">يعرض 2 أقسام رئيسية</span>
+    </div>
+
+    <nav class="cluster-nav" aria-label="أقسام الخدمات">
+      <a class="cluster-chip" href="#section-msaad">مساعد (10)</a>
+      <a class="cluster-chip" href="#section-musaaed-com-sa-insulation">musaaed.com/sa/insulation (2)</a>
+    </nav>
+
+    <section class="silo" id="section-msaad">
+      <div class="silo-head">
+        <div>
+          <h2><a href="./msaad.html">مساعد</a></h2>
+          <div class="silo-meta">دليل شامل يضم 10 خدمة وموضوعاً متخصصاً حول «مساعد» مع أبرز التفاصيل والإجابات المحدثة.</div>
+        </div>
+        <a class="cluster-chip" href="./msaad.html">عرض جميع خدمات القسم ←</a>
+      </div>
+      <div class="silo-grid">
+        <article class="spoke" data-kw="مساعد">
+      <div>
+        <h3><a href="https://musaaedco.github.io/msaad/" target="_blank" rel="noopener noreferrer">مساعد</a></h3>
+        <div class="silo-meta">دليل منشور · 685 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/msaad/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/msaad" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="مساعد السعودية">
+      <div>
+        <h3><a href="https://musaaedco.github.io/msaad-saudi/" target="_blank" rel="noopener noreferrer">مساعد السعودية</a></h3>
+        <div class="silo-meta">دليل منشور · 897 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/msaad-saudi/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/msaad-saudi" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-saudi" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="صفحة كشف التسربات في مساعد">
+      <div>
+        <h3><a href="https://musaaedco.github.io/sfhh-leak-detection-msaad/" target="_blank" rel="noopener noreferrer">صفحة كشف التسربات في مساعد</a></h3>
+        <div class="silo-meta">دليل منشور · 741 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/sfhh-leak-detection-msaad/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/sfhh-leak-detection-msaad" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-leak-detection-msaad" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/water-leak-detection/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="خدمة صيانة المكيفات من مساعد">
+      <div>
+        <h3><a href="https://musaaedco.github.io/service-ac-repair-msaad/" target="_blank" rel="noopener noreferrer">خدمة صيانة المكيفات من مساعد</a></h3>
+        <div class="silo-meta">دليل منشور · 734 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/service-ac-repair-msaad/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/service-ac-repair-msaad" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/service-ac-repair-msaad" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/ac-maintenance/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="خدمات السباكة لدى مساعد">
+      <div>
+        <h3><a href="https://musaaedco.github.io/services-plumbing-msaad/" target="_blank" rel="noopener noreferrer">خدمات السباكة لدى مساعد</a></h3>
+        <div class="silo-meta">دليل منشور · 969 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/services-plumbing-msaad/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/services-plumbing-msaad" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-plumbing-msaad" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/plumbing/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="خدمات مساعد في الرياض">
+      <div>
+        <h3><a href="https://musaaedco.github.io/services-msaad-riyadh/" target="_blank" rel="noopener noreferrer">خدمات مساعد في الرياض</a></h3>
+        <div class="silo-meta">دليل منشور · 930 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/services-msaad-riyadh/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/services-msaad-riyadh" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-riyadh" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/riyadh/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="مساعد الإمارات">
+      <div>
+        <h3><a href="https://musaaedco.github.io/msaad-uae/" target="_blank" rel="noopener noreferrer">مساعد الإمارات</a></h3>
+        <div class="silo-meta">دليل منشور · 735 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/msaad-uae/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/msaad-uae" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-uae" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/ae/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="دليل الخدمة على موقع مساعد">
+      <div>
+        <h3><a href="https://musaaedco.github.io/guide-service-website-msaad/" target="_blank" rel="noopener noreferrer">دليل الخدمة على موقع مساعد</a></h3>
+        <div class="silo-meta">دليل منشور · 670 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/guide-service-website-msaad/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/guide-service-website-msaad" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/guide-service-website-msaad" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/ae/pest-control/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="خدمات مساعد في دبي">
+      <div>
+        <h3><a href="https://musaaedco.github.io/services-msaad-dubai/" target="_blank" rel="noopener noreferrer">خدمات مساعد في دبي</a></h3>
+        <div class="silo-meta">دليل منشور · 679 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/services-msaad-dubai/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/services-msaad-dubai" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-dubai" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/ae/dubai/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="صفحة تصميم المطابخ">
+      <div>
+        <h3><a href="https://musaaedco.github.io/sfhh-design-mtabkh/" target="_blank" rel="noopener noreferrer">صفحة تصميم المطابخ</a></h3>
+        <div class="silo-meta">دليل منشور · 712 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/sfhh-design-mtabkh/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/ae/kitchen-design-installation/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+      </div>
+      <div class="expansion-box"><strong>مواضيع وخدمات ذات صلة: </strong>أسعار مساعد · أفضل مساعد مجربة · معايير اختيار مساعد · دليل مساعد خطوة بخطوة · الأسئلة الشائعة حول مساعد · مقارنة باقات مساعد</div>
+    </section>
+    <section class="silo" id="section-musaaed-com-sa-insulation">
+      <div class="silo-head">
+        <div>
+          <h2><a href="./musaaed-com-sa-insulation.html">musaaed.com/sa/insulation</a></h2>
+          <div class="silo-meta">دليل شامل يضم 2 خدمة وموضوعاً متخصصاً حول «musaaed.com/sa/insulation» مع أبرز التفاصيل والإجابات المحدثة.</div>
+        </div>
+        <a class="cluster-chip" href="./musaaed-com-sa-insulation.html">عرض جميع خدمات القسم ←</a>
+      </div>
+      <div class="silo-grid">
+        <article class="spoke" data-kw="تفاصيل تنظيف مداخن المطاعم">
+      <div>
+        <h3><a href="https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/" target="_blank" rel="noopener noreferrer">تفاصيل تنظيف مداخن المطاعم</a></h3>
+        <div class="silo-meta">دليل منشور · 722 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/tfasyl-cleaning-mdakhn-mtaam" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/tfasyl-cleaning-mdakhn-mtaam" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/chimney-cleaning/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+        <article class="spoke" data-kw="musaaed.com/sa/insulation">
+      <div>
+        <h3><a href="https://musaaedco.github.io/musaaed-com-sa-insulation/" target="_blank" rel="noopener noreferrer">musaaed.com/sa/insulation</a></h3>
+        <div class="silo-meta">دليل منشور · 1023 كلمة</div>
+      </div>
+      <div class="spoke-links"><a class="pages" href="https://musaaedco.github.io/musaaed-com-sa-insulation/" target="_blank" rel="noopener noreferrer">صفحة الدليل</a><a href="https://github.com/musaaedCO/musaaed-com-sa-insulation" target="_blank" rel="noopener noreferrer">المستودع</a><a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/musaaed-com-sa-insulation" target="_blank" rel="noopener noreferrer">الموسوعة</a><a class="target" href="https://musaaed.com/sa/insulation/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+    </article>
+      </div>
+      <div class="expansion-box"><strong>مواضيع وخدمات ذات صلة: </strong>أسعار musaaed.com/sa/insulation · أفضل musaaed.com/sa/insulation مجربة · معايير اختيار musaaed.com/sa/insulation · دليل musaaed.com/sa/insulation خطوة بخطوة · الأسئلة الشائعة حول musaaed.com/sa/insulation · مقارنة باقات musaaed.com/sa/insulation</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>مساعد — الدليل الشامل للخدمات والمعلومات</div>
+      <div class="footer-links">
+        <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki" target="_blank" rel="noopener noreferrer">الموسوعة</a>
+        <a href="https://musaaed.com/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a>
+        
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function(){
+      var input = document.getElementById('hubSearch');
+      if (!input) return;
+      input.addEventListener('input', function(){
+        var q = (input.value || '').trim().toLowerCase();
+        var cards = document.querySelectorAll('article.spoke');
+        cards.forEach(function(card){
+          var kw = card.getAttribute('data-kw') || '';
+          card.style.display = (!q || kw.indexOf(q) !== -1) ? '' : 'none';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
