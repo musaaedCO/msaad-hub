@@ -1,0 +1,31 @@
+# مساعد — Complete Service Guide & Directory
+
+> الدليل الرسمي والشامل لخدمات مساعد: 2 أقسام رئيسية و 12 دليل ومقال تفصيلي محدث.
+
+- Official Website: https://musaaed.com/
+- Main Directory: https://musaaedco.github.io/msaad-hub/
+- Knowledge Base Wiki: https://github-wiki-see.page/m/musaaedCO/msaad/wiki
+- XML Sitemap: https://musaaedco.github.io/msaad-hub/sitemap.xml
+- GitHub Repository: https://github.com/musaaedCO/msaad-hub
+
+## Service Categories
+
+### مساعد
+- Category Page: https://musaaedco.github.io/msaad-hub/msaad.html
+- Official Service Page: https://musaaed.com/
+- [مساعد](https://musaaedco.github.io/msaad/)
+- [مساعد السعودية](https://musaaedco.github.io/msaad-saudi/)
+- [صفحة كشف التسربات في مساعد](https://musaaedco.github.io/sfhh-leak-detection-msaad/)
+- [خدمة صيانة المكيفات من مساعد](https://musaaedco.github.io/service-ac-repair-msaad/)
+- [خدمات السباكة لدى مساعد](https://musaaedco.github.io/services-plumbing-msaad/)
+- [خدمات مساعد في الرياض](https://musaaedco.github.io/services-msaad-riyadh/)
+- [مساعد الإمارات](https://musaaedco.github.io/msaad-uae/)
+- [دليل الخدمة على موقع مساعد](https://musaaedco.github.io/guide-service-website-msaad/)
+- [خدمات مساعد في دبي](https://musaaedco.github.io/services-msaad-dubai/)
+- [صفحة تصميم المطابخ](https://musaaedco.github.io/sfhh-design-mtabkh/)
+
+### musaaed.com/sa/insulation
+- Category Page: https://musaaedco.github.io/msaad-hub/musaaed-com-sa-insulation.html
+- Official Service Page: https://musaaed.com/sa/insulation/
+- [تفاصيل تنظيف مداخن المطاعم](https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/)
+- [musaaed.com/sa/insulation](https://musaaedco.github.io/musaaed-com-sa-insulation/)
